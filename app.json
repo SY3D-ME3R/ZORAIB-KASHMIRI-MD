@@ -1,0 +1,13 @@
+{
+  "name": "ZORAIB-KASHMIRI-MD",
+  "description": "ZORAIB KASHMIRI WhatsApp bot by SY3D-ME3R (Baileys, Heroku-ready)",
+  "keywords": ["whatsapp", "bot", "baileys"],
+  "buildpacks": [{ "url": "heroku/nodejs" }],
+  "env": {
+    "BOT_NAME": { "description": "Bot ka naam", "value": "ZORAIB KASHMIRI", "required": false },
+    "OWNER_NUMBER": { "description": "Owner ka WhatsApp number, country code ke saath", "required": false },
+    "PHONE_NUMBER": { "description": "Bot wala number pairing code ke liye, country code ke saath", "required": false },
+    "PREFIX": { "description": "Command prefix", "value": ".", "required": false }
+  },
+  "scripts": { "start": "node index.js" }
+}

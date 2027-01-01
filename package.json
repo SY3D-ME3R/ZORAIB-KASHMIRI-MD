@@ -1,0 +1,29 @@
+{
+  "author": "SY3D-ME3R",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "axios": "^1.8.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.5"
+  },
+  "description": "ZORAIB KASHMIRI - full WhatsApp bot by SY3D-ME3R",
+  "engines": {
+    "node": "20.x"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "zoraib-kashmiri"
+  ],
+  "license": "ISC",
+  "main": "index.js",
+  "name": "zoraib-kashmiri-md",
+  "scripts": {
+    "check": "node --check index.js && node --check config.js && node --check lib/handler.js && node --check lib/pairPage.js",
+    "start": "node index.js"
+  },
+  "version": "1.0.0"
+}
